@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, 
+    initial-scale=1.0">
+    <title>English Course</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #74ABE2, #5563DE);
+            font-family:'Poppins', sans-serif;
+            text-align: center;
+            color: wihite;
+            padding: 60px 20px;}
+            .card {
+                background: rgba(255, 255, 255, 0.1);
+                border-radius: 20px;
+                padding: 40px;
+                max-width: 500px;
+                margin: auto;
+                backdrop-filter: blur(10px);
+                box-shadow: 0 8px 20px
+                rgba(0,0,0,0.2);
+            }
+            h1 {
+                font-size: 2em;
+                margin-bottom: 10px ;
+            }
+            p {
+                font-size: 1.1em;
+                line-height: 1.6;
+            }
+            a {
+                display: inline-block;
+                margin-top: 20px;
+                padding: 12px 25px;
+                background: #fff;
+                color: #5563DE;
+                font-weight: bold;
+                border-radius: 10px;
+                text-decoration: none;
+                transition: all 0.3s ease;
+            }
+            a:hover {
+                background: #5563DE;
+                color: white;
+            }
+            </style>
+    </head>
+    <body>
+        <div class="card">
+            <h1> English Speaking Class </h1>
+            <p>Speak English  confidently in just 5days a week!This course focuses only
+                on speaking practice-no boring grammar lessons. Learn through real 
+                conversations, daily topics, and movie examples to build your fluency
+                naturally and easily.
+            </p>
+            <ul>
+                <li>How to speak English confidently</li>
+                <li>Real-life conversation skills</li>
+                <li>Pronounciation and listening through movie clips</li>
+                <li>Daily speaking practice methods</li>
+            </ul>
+            <p>📅 Class Days: Monday to Friday<br>
+  🕒 Duration: 30–45 minutes per day<br>
+  🎯 Focus: Speaking only</p>
+
+  <a href="https://t.me/st33ar" target="_blank">Join Now</a>
+
+  <hr>
+
+  <p>တစ်ပတ် ၅ ရက် သင်တန်းနဲ့ အင်္ဂလိပ်စကားပြောခြင်းကို ယုံကြည်စွာ လေ့လာပါ။ Grammar သင်ခန်းစာမပါဘဲ၊ နေ့စဉ်စကားပြောနဲ့ ရုပ်ရှင်ကဏ္ဍတွေဖြင့် သဘာဝလိုပြောနိုင်အောင် လေ့ကျင့်ပေးမည်။</p>
+
+  <p>💬 သင်လေ့လာရမယ့်အကြောင်းအရာများ –</p>
+  <ul>
+    <li>ယုံကြည်စွာ စကားပြောနိုင်ခြင်း</li>
+    <li>နေ့စဉ်သုံး စကားပြောနည်းများ</li>
+    <li>ရုပ်ရှင်နဲ့ အသံအခြေပြုပြီး နားထောင်ခြင်းနဲ့ အသံထွက်လေ့ကျင့်ခြင်း</li>
+    <li>နေ့စဉ် Speaking လေ့ကျင့်ခြင်းနည်းများ</li>
+  </ul>
+
+  <p>📅 သင်ခန်းစာနေ့များ: တနင်္လာနေ့မှသောကြာနေ့အထိ<br>
+  🕒 အချိန်: တစ်နေ့ ၃၀–၄၅ မိနစ်<br>
+  🎯 အထူးအသားပေး: Speaking only</p>
+
+  <a href="https://t.me/st33ar" target="_blank">အခုဆက်သွားပါ</a>
+</div>
+    </body>
+</html>
